@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Elite Trading Signals - Free Gold & Forex Signals</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0f172a;
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 20px 60px rgba(102, 126, 234, 0.4);
+        }
+
+        .hero h1 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .gold-text {
+            color: #FFD700;
+        }
+
+        .hero p {
+            font-size: 1.3em;
+            margin-bottom: 10px;
+            opacity: 0.95;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 2px solid rgba(255,255,255,0.2);
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #FFD700;
+        }
+
+        .stat-label {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+
+        .cta-box {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            margin: 30px 0;
+            box-shadow: 0 20px 60px rgba(245, 87, 108, 0.4);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+        }
+
+        .cta-box h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        .cta-box p {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .telegram-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .telegram-btn {
+            display: block;
+            background: white;
+            color: #667eea;
+            padding: 20px 30px;
+            text-decoration: none;
+            border-radius: 15px;
+            font-weight: bold;
+            font-size: 1.3em;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .telegram-btn:before {
+            content: "📱";
+            margin-right: 10px;
+            font-size: 1.2em;
+        }
+
+        .telegram-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+        }
+
+        .telegram-btn.gold {
+            background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+            color: #000;
+        }
+
+        .arrow {
+            font-size: 2em;
+            animation: bounce 1s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .benefits {
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+        }
+
+        .benefits h3 {
+            color: #FFD700;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .benefit-list {
+            list-style: none;
+        }
+
+        .benefit-list li {
+            padding: 15px;
+            margin: 10px 0;
+            background: #0f172a;
+            border-radius: 10px;
+            font-size: 1.1em;
+            border-left: 4px solid #FFD700;
+            display: flex;
+            align-items: center;
+        }
+
+        .benefit-list li:before {
+            content: "✓";
+            color: #FFD700;
+            font-weight: bold;
+            font-size: 1.5em;
+            margin-right: 15px;
+        }
+
+        .urgency {
+            background: #dc2626;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            margin: 20px 0;
+            animation: flash 2s infinite;
+        }
+
+        @keyframes flash {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.8; }
+        }
+
+        .urgency p {
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+
+        .social-proof {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 15px;
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .social-proof h4 {
+            color: #FFD700;
+            margin-bottom: 15px;
+            font-size: 1.4em;
+        }
+
+        .testimonial {
+            background: #0f172a;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+            border-left: 3px solid #667eea;
+        }
+
+        .testimonial p {
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+
+        .testimonial .author {
+            color: #FFD700;
+            font-weight: bold;
+        }
+
+        .disclaimer {
+            background: rgba(255, 243, 205, 0.1);
+            border-left: 4px solid #ffc107;
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 10px;
+            font-size: 0.9em;
+            color: #ffc107;
+        }
+
+        .final-cta {
+            position: sticky;
+            bottom: 20px;
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(16, 185, 129, 0.5);
+            z-index: 1000;
+        }
+
+        .final-cta a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            font-size: 1.3em;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 1.8em;
+            }
+
+            .stat-number {
+                font-size: 2em;
+            }
+
+            .cta-box h2 {
+                font-size: 1.5em;
+            }
+
+            .telegram-btn {
+                font-size: 1.1em;
+                padding: 18px 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero">
+            <h1>🎯 Elite Trading Signals</h1>
+            <p>Premium <span class="gold-text">Gold & Forex</span> Trading Signals</p>
+            <p style="font-size: 1em;">Join 1000+ Profitable Traders Today!</p>
+            
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number">1000+</div>
+                    <div class="stat-label">Active Members</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">Daily</div>
+                    <div class="stat-label">Free Signals</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Support</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="urgency">
+            <p>⚡ Limited Time: FREE Access to Both Premium Channels!</p>
+        </div>
+
+        <div class="cta-box">
+            <h2>🚀 Join Our FREE Telegram Channels Now!</h2>
+            <p>Get instant access to professional trading signals</p>
+            
+            <div class="telegram-buttons">
+                <a href="https://t.me/+44zyLrLuNgozMDI0" class="telegram-btn" target="_blank">
+                    Join Prime Gold Signals
+                </a>
+                
+                <a href="https://t.me/+5g3sx7HklaVkN2Zk" class="telegram-btn gold" target="_blank">
+                    Join Gold Pips Hunter
+                </a>
+            </div>
+
+            <p style="font-size: 1em; margin-top: 20px;">👆 Click any button above to join instantly!</p>
+        </div>
+
+        <div class="benefits">
+            <h3>✨ What You'll Get Inside:</h3>
+            <ul class="benefit-list">
+                <li>Daily Gold (XAU/USD) Trading Signals</li>
+                <li>Real-Time Market Analysis & Updates</li>
+                <li>Entry, Stop Loss & Take Profit Levels</li>
+                <li>Professional Risk Management Tips</li>
+                <li>Trading Psychology & Strategies</li>
+                <li>24/7 Community Support</li>
+                <li>Account Management Services Available</li>
+            </ul>
+        </div>
+
+        <div class="social-proof">
+            <h4>💬 What Our Members Say:</h4>
+            
+            <div class="testimonial">
+                <p>"Best signals I've found! Very accurate and timely."</p>
+                <div class="author">- Ahmed K., Karachi</div>
+            </div>
+            
+            <div class="testimonial">
+                <p>"Finally learning proper trading strategies. Great community!"</p>
+                <div class="author">- Sarah M., Lahore</div>
+            </div>
+            
+            <div class="testimonial">
+                <p>"Professional analysis daily. Worth joining!"</p>
+                <div class="author">- Hassan R., Islamabad</div>
+            </div>
+        </div>
+
+        <div class="cta-box" style="background: linear-gradient(135deg, #10b981 0%, #059669 100%);">
+            <h2>⏰ Don't Miss Out!</h2>
+            <p>1000+ traders are already profiting. Join them now!</p>
+            
+            <div class="telegram-buttons">
+                <a href="https://t.me/+44zyLrLuNgozMDI0" class="telegram-btn" target="_blank">
+                    📱 Join Prime Gold Signals FREE
+                </a>
+                
+                <a href="https://t.me/+5g3sx7HklaVkN2Zk" class="telegram-btn gold" target="_blank">
+                    📱 Join Gold Pips Hunter FREE
+                </a>
+            </div>
+        </div>
+
+        <div class="disclaimer">
+            <strong>⚠️ Risk Disclaimer:</strong> Trading Forex and Gold involves substantial risk of loss. All signals are for educational purposes only. Past performance does not guarantee future results. Trade responsibly and never invest more than you can afford to lose.
+        </div>
+
+        <div class="final-cta">
+            <a href="https://t.me/+44zyLrLuNgozMDI0" target="_blank">
+                👉 TAP HERE TO JOIN FREE NOW! 👈
+            </a>
+        </div>
+    </div>
+</body>
+</html>
